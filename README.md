@@ -4,7 +4,7 @@
 - 🔭 I’m currently associated with a MNC and working as a Senior Software Engineer
 - 🌱 I’m currently learning advanced concepts of AWS and Azure
 - 👯 I’m looking to collaborate with other content creators on [YouTube][youtube]
-- 🥅 2024-2025 Goals: get 10k subscribers on YouTube
+- 🥅 2026-2027 Goals: get 10k subscribers on YouTube
 - ⚡ Fun fact: I love to watch cricket & listen to songs
 
 **Connect with me:**
