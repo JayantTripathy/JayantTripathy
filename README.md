@@ -12,7 +12,7 @@
 
 ## Hi, I'm Jayant 👋
 
-I'm a Senior Software Engineer working with **.NET, Azure and AWS**. Outside work I run **JT Dev**, where I turn what I learn into tutorials for beginner and intermediate developers. There are 270+ posts on [the blog](https://jayanttripathy.com/), plus videos on [YouTube](https://www.youtube.com/channel/UCGMIQbP73iDEmtR3wGbXnlQ).
+I work with **.NET, Azure and AWS**. Outside work I run **JT Dev**, where I turn what I learn into tutorials for beginner and intermediate developers. There are 270+ posts on [the blog](https://jayanttripathy.com/), plus videos on [YouTube](https://www.youtube.com/channel/UCGMIQbP73iDEmtR3wGbXnlQ).
 
 - 🔭 **Writing about now:** AI for .NET and Python developers, including RAG, MCP servers and AI agents
 - 🌱 **Going deeper into:** advanced AWS and Azure
