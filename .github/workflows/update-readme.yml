@@ -1,0 +1,31 @@
+name: Update README with latest posts and videos
+
+on:
+  schedule:
+    - cron: "30 1 * * *" # every day at 7:00 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Latest blog posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: BLOG-POST-LIST
+          feed_list: https://jayanttripathy.com/rss.xml
+          max_post_count: 5
+          commit_message: Update latest blog posts
+
+      - name: Latest YouTube videos
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: YOUTUBE
+          feed_list: https://www.youtube.com/feeds/videos.xml?channel_id=UCGMIQbP73iDEmtR3wGbXnlQ
+          max_post_count: 5
+          commit_message: Update latest YouTube videos
