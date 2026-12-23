@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jayanttripathy.com/"><img src="./assets/banner.svg" alt="Jayant Tripathy, Senior Software Engineer and creator of JT Dev. Simplifying .NET, AI and Cloud" width="100%" /></a>
+    <a href="https://jayanttripathy.com/"><img src="./assets/banner-v2.svg" alt="Jayant Tripathy. Welcome to JT Dev. Simplifying .NET, AI and Cloud" width="100%" /></a>
 </p>
 
 <p align="center">
