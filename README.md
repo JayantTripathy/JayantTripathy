@@ -23,11 +23,11 @@ I work with **.NET, Azure and AWS**. Outside work I run **JT Dev**, where I turn
 ## 📕 Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
-- [What Is RAG? Chat With Your Own PDFs in .NET, Explained Simply (DocChat.JT Part 1)](https://jayanttripathy.com/what-is-rag-dotnet/)
+- [What Is RAG? Chat With Your Own PDFs in .NET, Explained Simply &lpar;DocChat.JT Part 1&rpar;](https://jayanttripathy.com/what-is-rag-dotnet/)
 - [Goodbye Result&lt;T&gt;: C# 15 Union Types in a Real ASP.NET Core Web API](https://jayanttripathy.com/csharp-15-union-types-web-api-result-pattern/)
-- [Your First AI Agent in Python with the OpenAI Agents SDK, Free with Ollama Too (AgentForge.JT Part 2)](https://jayanttripathy.com/first-ai-agent-python-openai-agents-sdk/)
-- [What Is an AI Agent? A Beginner's Guide for Python Developers (AgentForge.JT Part 1)](https://jayanttripathy.com/what-is-an-ai-agent-python/)
-- [Build an MCP Server in .NET 11 for Your SQL Server Database (Read-Only and Safe)](https://jayanttripathy.com/build-mcp-server-dotnet-11-sql-server/)
+- [Your First AI Agent in Python with the OpenAI Agents SDK, Free with Ollama Too &lpar;AgentForge.JT Part 2&rpar;](https://jayanttripathy.com/first-ai-agent-python-openai-agents-sdk/)
+- [What Is an AI Agent? A Beginner’s Guide for Python Developers &lpar;AgentForge.JT Part 1&rpar;](https://jayanttripathy.com/what-is-an-ai-agent-python/)
+- [Build an MCP Server in .NET 11 for Your SQL Server Database &lpar;Read-Only and Safe&rpar;](https://jayanttripathy.com/build-mcp-server-dotnet-11-sql-server/)
 <!-- BLOG-POST-LIST:END -->
 
 [See all posts →](https://jayanttripathy.com/)
