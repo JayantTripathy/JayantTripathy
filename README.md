@@ -23,11 +23,11 @@ I work with **.NET, Azure and AWS**. Outside work I run **JT Dev**, where I turn
 ## 📕 Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [.NET 8 and 9 Are Out of Support: Upgrade to .NET 10 LTS or .NET 11?](https://jayanttripathy.com/dotnet-8-9-end-of-support-upgrade-dotnet-10-or-11/)
+- [Read and Chunk Your PDFs in .NET for RAG, Keeping Page Numbers &lpar;DocChat.JT Part 2&rpar;](https://jayanttripathy.com/read-chunk-pdf-dotnet-rag/)
 - [Structured Output in Python for AI Agents with Pydantic, Free with Ollama Too &lpar;AgentForge.JT Part 4&rpar;](https://jayanttripathy.com/structured-output-python-ai-agent-pydantic/)
 - [Give Your AI Agent Tools in Python with the OpenAI Agents SDK, Free with Ollama Too &lpar;AgentForge.JT Part 3&rpar;](https://jayanttripathy.com/ai-agent-tools-python-openai-agents-sdk/)
 - [What Is RAG? Chat With Your Own PDFs in .NET, Explained Simply &lpar;DocChat.JT Part 1&rpar;](https://jayanttripathy.com/what-is-rag-dotnet/)
-- [Goodbye Result&lt;T&gt;: C# 15 Union Types in a Real ASP.NET Core Web API](https://jayanttripathy.com/csharp-15-union-types-web-api-result-pattern/)
-- [Your First AI Agent in Python with the OpenAI Agents SDK, Free with Ollama Too &lpar;AgentForge.JT Part 2&rpar;](https://jayanttripathy.com/first-ai-agent-python-openai-agents-sdk/)
 <!-- BLOG-POST-LIST:END -->
 
 [See all posts →](https://jayanttripathy.com/)
