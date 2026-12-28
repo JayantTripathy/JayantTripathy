@@ -35,11 +35,11 @@ I work with **.NET, Azure and AWS**. Outside work I run **JT Dev**, where I turn
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
-- [.NET 8 Authentication with Identity in a Web API using Bearer Tokens and Cookies](https://youtu.be/gNTIvZrXnmg)
-- [How to Deploy Angular 17 App in GitHub Pages](https://youtu.be/_zcwJ_2eL6Y)
-- [Deploy ASP .Net Core app to Azure App Service](https://youtu.be/vZl-r8w08Hs)
-- [Installing and setting up the AWS Toolkit for Visual Studio Code](https://youtu.be/3T6MrRIyrbo)
-- [Installing and setting up the AWS Toolkit for Visual Studio](https://youtu.be/VAHul9YnuYM)
+- [Your First AI Agent in Python &lpar;OpenAI Agents SDK, Free with Ollama&rpar; | AgentForge.JT Part 2](https://www.youtube.com/watch?v=B6U7WlvVLF0)
+- [What Is an AI Agent? Explained for Python Beginners &lpar;AgentForge.JT Part 1&rpar;](https://www.youtube.com/watch?v=q_D4a07MJQQ)
+- [Epochs, Batches and Learning Rate Explained: How Long Does AI Train? #ai #shorts](https://www.youtube.com/shorts/RGORstO3zbk)
+- [Backpropagation Explained: How AI Finds Which Weight to Blame #ai #shorts](https://www.youtube.com/shorts/vKpN8-4J_4A)
+- [Microsoft Entra ID Basics: Users, Groups, App Registrations and MFA #azure #shorts](https://www.youtube.com/shorts/So3i-jYefkU)
 <!-- YOUTUBE:END -->
 
 [Subscribe to JT Dev →](https://www.youtube.com/channel/UCGMIQbP73iDEmtR3wGbXnlQ?sub_confirmation=1)
