@@ -23,11 +23,11 @@ I work with **.NET, Azure and AWS**. Outside work I run **JT Dev**, where I turn
 ## 📕 Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Deploy a .NET 10 API to Azure Container Apps with GitHub Actions &lpar;No Passwords, Step by Step&rpar;](https://jayanttripathy.com/deploy-dotnet-10-api-azure-container-apps-github-actions/)
 - [REST API vs GraphQL in .NET 11: One Employee API Built Both Ways &lpar;When to Use Which&rpar;](https://jayanttripathy.com/rest-api-vs-graphql-dotnet/)
 - [CloudStorageDeck NuGet Package: Azure Blob Storage UI for ASP.NET Core](https://jayanttripathy.com/azure-blob-storage-ui-aspnet-core/)
 - [AI Agent Guardrails in Python: Safety Checks and Memory &lpar;Part 5&rpar;](https://jayanttripathy.com/ai-agent-guardrails-memory-python/)
 - [Built-in Validation vs FluentValidation in .NET 11 Minimal APIs: Which Should You Use?](https://jayanttripathy.com/dotnet-11-minimal-api-validation-vs-fluentvalidation/)
-- [.NET 8 and 9 Are Out of Support: Upgrade to .NET 10 LTS or .NET 11?](https://jayanttripathy.com/dotnet-8-9-end-of-support-upgrade-dotnet-10-or-11/)
 <!-- BLOG-POST-LIST:END -->
 
 [See all posts →](https://jayanttripathy.com/)
