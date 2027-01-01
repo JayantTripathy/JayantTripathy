@@ -35,11 +35,11 @@ I work with **.NET, Azure and AWS**. Outside work I run **JT Dev**, where I turn
 ## 📺 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [UPI System Design on Azure | Where Did My ₹500 Go? &lpar;Pending, Ledger, Idempotency&rpar;](https://www.youtube.com/watch?v=824OALRC5as)
 - [RNN Explained: How AI Reads Sequences One Word at a Time #ai #shorts](https://www.youtube.com/shorts/dfGev9ktPNk)
 - [CNN Explained: How AI Sees Images &lpar;Convolutional Neural Networks&rpar; #ai #shorts](https://www.youtube.com/shorts/2ElR11JbiRY)
 - [Give Your AI Agent Tools in Python &lpar;OpenAI Agents SDK, Free with Ollama&rpar; | AgentForge.JT Part 3](https://www.youtube.com/watch?v=uWw_TtjIOMw)
 - [Your First AI Agent in Python &lpar;OpenAI Agents SDK, Free with Ollama&rpar; | AgentForge.JT Part 2](https://www.youtube.com/watch?v=B6U7WlvVLF0)
-- [What Is an AI Agent? Explained for Python Beginners &lpar;AgentForge.JT Part 1&rpar;](https://www.youtube.com/watch?v=q_D4a07MJQQ)
 <!-- YOUTUBE:END -->
 
 [Subscribe to JT Dev →](https://www.youtube.com/channel/UCGMIQbP73iDEmtR3wGbXnlQ?sub_confirmation=1)
