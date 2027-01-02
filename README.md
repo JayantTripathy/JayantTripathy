@@ -23,11 +23,11 @@ I work with **.NET, Azure and AWS**. Outside work I run **JT Dev**, where I turn
 ## 📕 Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Python for C# Developers: 12 Differences That Trip You Up &lpar;Side-by-Side Code&rpar;](https://jayanttripathy.com/python-for-csharp-developers/)
+- [Deploy a .NET 10 API to AWS Elastic Beanstalk with GitHub Actions &lpar;Part 1: Hosting .NET on AWS&rpar;](https://jayanttripathy.com/deploy-dotnet-10-api-aws-elastic-beanstalk-github-actions/)
 - [Deploy a .NET 10 API to Azure Container Apps with GitHub Actions &lpar;No Passwords, Step by Step&rpar;](https://jayanttripathy.com/deploy-dotnet-10-api-azure-container-apps-github-actions/)
 - [REST API vs GraphQL in .NET 11: One Employee API Built Both Ways &lpar;When to Use Which&rpar;](https://jayanttripathy.com/rest-api-vs-graphql-dotnet/)
 - [CloudStorageDeck NuGet Package: Azure Blob Storage UI for ASP.NET Core](https://jayanttripathy.com/azure-blob-storage-ui-aspnet-core/)
-- [AI Agent Guardrails in Python: Safety Checks and Memory &lpar;Part 5&rpar;](https://jayanttripathy.com/ai-agent-guardrails-memory-python/)
-- [Built-in Validation vs FluentValidation in .NET 11 Minimal APIs: Which Should You Use?](https://jayanttripathy.com/dotnet-11-minimal-api-validation-vs-fluentvalidation/)
 <!-- BLOG-POST-LIST:END -->
 
 [See all posts →](https://jayanttripathy.com/)
